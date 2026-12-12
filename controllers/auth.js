@@ -24,7 +24,7 @@ function signInRequired(res) {
 
 export const login = async (req, res) => {
   // #swagger.summary = 'Sign in with GitHub'
-  // #swagger.description = 'Open /github directly in the browser. After signing in, GitHub returns to the callback and the API redirects to Swagger.'
+  // #swagger.description = 'Open [Sign in with GitHub](/github) in this browser. After authorization, GameGo returns you to Swagger. Run GET /auth/me to check your session.'
   // #swagger.responses[302] = { description: 'Redirect to GitHub' }
   // #swagger.responses[503] = { description: 'GitHub OAuth is not configured' }
   // #swagger.responses[500] = { description: 'Sign-in could not be started' }

@@ -553,7 +553,7 @@
           "OAuth"
         ],
         "summary": "Sign in with GitHub",
-        "description": "Open /github directly in the browser. After signing in, GitHub returns to the callback and the API redirects to Swagger.",
+        "description": "Open [Sign in with GitHub](/github) in this browser. After authorization, GameGo returns you to Swagger. Run GET /auth/me to check your session.",
         "responses": {
           "302": {
             "description": "Redirect to GitHub"
